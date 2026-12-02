@@ -13,7 +13,7 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
 
   return (
     <html lang="fa-IR">
-      <body>
+      <body className="bg-slate-700">
         <main>{children}</main>
       </body>
     </html>
