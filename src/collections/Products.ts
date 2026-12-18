@@ -19,5 +19,6 @@ export const Products: CollectionConfig = {
       required: true,
     },
     { name: 'quantity', type: 'number', defaultValue: 0, min: 0, required: true },
+    { name: 'categories', type: 'relationship', relationTo: 'categories', hasMany: true },
   ],
 }
